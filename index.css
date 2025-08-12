@@ -1,0 +1,27 @@
+body{
+    background-image: url(./img7.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+#res{
+    height: 50px;
+    width: 600px;
+    font-size: small;
+    text-align: right;
+    padding: 10px;
+    border: none;
+    color: #fff;
+    outline: none;
+     border-radius: 10px;
+    background-color: rgb(184, 12, 12);
+}
+#tr,td{
+    height: 100px;
+    width: 100px;
+}
+button{
+    height: 100px;
+    width: 150px;
+    font-size: large;
+    background-color: transparent;
+}
